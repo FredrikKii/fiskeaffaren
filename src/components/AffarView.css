@@ -32,7 +32,8 @@
   display: block;
   border-radius: 4px;
   object-fit: cover;
-  object-position: center 60%;
+  /* Crop 5% from top: anchor lower so top 5% is above view */
+  object-position: center 65%;
 }
 
 /* Kategorier */
@@ -287,10 +288,16 @@
   max-width: 90%;
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.8);
   animation: slideIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+  user-select: none;
+  -webkit-user-select: none;
 }
 
 .out-of-stock-message p {
   margin: 0;
+}
+
+.category-btn-spon:hover {
+  visibility: hidden;
 }
 
 .close-message-button {

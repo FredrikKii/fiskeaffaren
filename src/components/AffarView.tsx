@@ -43,7 +43,7 @@ const SATIR_PRODUCTS: SatirProduct[] = [
   },
   {
     id: '4',
-    name: 'Underbart Bete',
+    name: 'BioWorms',
     description: 'Doftmask som lockar till sig alla fiskar inom 10 km.',
     price: '499 kr',
     image: bioWormsImage,
@@ -122,7 +122,7 @@ export default function AffarView() {
 
       {/* Kategorier */}
       <div className="affar-categories">
-        <button type="button" className="category-btn">Spön</button>
+        <button type="button" className="category-btn category-btn-spon">Spön</button>
         <button
           type="button"
           className="category-btn category-btn-beten"
@@ -285,7 +285,7 @@ export default function AffarView() {
           </div>
         </div>
         <div className="footer-bottom">
-          <p>&copy; 2024 FiskeFantasy - Sveriges sämsta fiskeaffär (med stolthet)</p>
+          <p>&copy; 2026 Fiskeaffären - Sveriges sämsta fiskeaffär (med stolthet)</p>
         </div>
       </footer>
     </div>
